@@ -3516,7 +3516,7 @@
   },
   "r1261": {
     "APPName": "_MY",
-    "DeviceCategory": "i",
+    "DeviceCategory": "w",
     "DeviceType": "MYQ12D_AF_V0-A_MY",
     "Solution": "AIOT",
     "revisions": [
@@ -3530,6 +3530,17 @@
         "size": 11280468,
         "source_url": "https://ossfiles002.oss-cn-shanghai.aliyuncs.com/_MY/MYQ12D_AF_VO-A_MY/firmware_MYQ12D_V0_AF_V3.4.6.3_MY_20260429170456.bin",
         "version": "3.4.6.3"
+      },
+      {
+        "archived_at": "2026-11-30T16:13:10Z",
+        "asset_url": "https://github.com/OpenIPC/anjoyupdates/releases/download/firmware-archive/r1261__firmware_MYQ12D_V0_AF_V4.0.0.1_MY_20261125095356.bin",
+        "file": "firmware_MYQ12D_V0_AF_V4.0.0.1_MY_20261125095356.bin",
+        "md5": "eb0ec3004d207cb2d4aa0bf12fa2c59b",
+        "release_date": "20261125",
+        "sha256": "5a0d5924d2a6aec0e304cfadf62f8db9d4a73a809642964f29c8089dca3e72b5",
+        "size": 11239508,
+        "source_url": "https://ossfiles002.oss-cn-shanghai.aliyuncs.com/_MY/MYQ12D_AF_V0-A_MY/firmware_MYQ12D_V0_AF_V4.0.0.1_MY_20261125095356.bin",
+        "version": "4.0.0.1"
       }
     ]
   },
@@ -4339,6 +4350,25 @@
         "size": 14385244,
         "source_url": "https://ossfiles002.oss-cn-shanghai.aliyuncs.com/public/MN3108B_V0/firmware_MN3108B_V0-A1_V7.4.1.09_202611201501.bin",
         "version": "7.4.1.09"
+      }
+    ]
+  },
+  "r1464": {
+    "APPName": "_MY",
+    "DeviceCategory": "4",
+    "DeviceType": "MYQ12F-4G_AF_V0-A_4G_MY",
+    "Solution": "AIOT",
+    "revisions": [
+      {
+        "archived_at": "2026-11-30T16:13:16Z",
+        "asset_url": "https://github.com/OpenIPC/anjoyupdates/releases/download/firmware-archive/r1464__firmware_MYQ12F_V0_AF_V4.0.0.1_MY_MYQ12F-4G_V0_20261125092859.bin",
+        "file": "firmware_MYQ12F_V0_AF_V4.0.0.1_MY_MYQ12F-4G_V0_20261125092859.bin",
+        "md5": "2f0b2f76e506a40186d69c940cffb636",
+        "release_date": "20261125",
+        "sha256": "ede51ad5dda2aafb4e59f2770f424fd7898080d1930a8e08982961240a362567",
+        "size": 10317908,
+        "source_url": "https://ossfiles002.oss-cn-shanghai.aliyuncs.com/_MY/MYQ12F-4G_AF_V0-A_4G_MY/firmware_MYQ12F_V0_AF_V4.0.0.1_MY_MYQ12F-4G_V0_20261125092859.bin",
+        "version": "4.0.0.1"
       }
     ]
   },
@@ -7814,6 +7844,17 @@
         "size": 9762016,
         "source_url": "https://ossfiles002.oss-cn-shanghai.aliyuncs.com/_TV/MTE8B-4G3_AF_V1-A_BU_4G_TV/firmware_MTE8_V1_AF-A_V3.6.1.1_TV_MT-E8B-4G3_V1_20260827181336.bin",
         "version": "3.6.1.1"
+      },
+      {
+        "archived_at": "2026-11-30T16:13:19Z",
+        "asset_url": "https://github.com/OpenIPC/anjoyupdates/releases/download/firmware-archive/r1935__firmware_MTF45_V1_AF-A_V3.6.2.2_TV_MTF45-4GD_V1_20261008181804.bin",
+        "file": "firmware_MTF45_V1_AF-A_V3.6.2.2_TV_MTF45-4GD_V1_20261008181804.bin",
+        "md5": "59ea4ab6e01d095b33e51154ef0892d4",
+        "release_date": "20261008",
+        "sha256": "307c4aaacedaa3ed72d38d48b74049a6f348a333ff18727e1ffe94e786ee6796",
+        "size": 10506892,
+        "source_url": "https://ossfiles002.oss-cn-shanghai.aliyuncs.com/_TV/MTE8B-4G3_AF_V1-A_BU_4G_TV/firmware_MTF45_V1_AF-A_V3.6.2.2_TV_MTF45-4GD_V1_20261008181804.bin",
+        "version": "3.6.2.2"
       }
     ]
   },
@@ -7890,6 +7931,17 @@
         "size": 10062952,
         "source_url": "https://ossfiles002.oss-cn-shanghai.aliyuncs.com/_TV/MTE8B-4G3_AF_V4-A_BU_4G_TV/firmware_MTE8_V4_AF-A_V3.6.1.1_TV_MT-E8B-4GD_V4_20260827182019.bin",
         "version": "3.6.1.1"
+      },
+      {
+        "archived_at": "2026-11-30T16:13:26Z",
+        "asset_url": "https://github.com/OpenIPC/anjoyupdates/releases/download/firmware-archive/r1689__firmware_MTE8_V4_AF-A_V3.6.2.2_TV_MT-E8B-4GD_V4_20261008181648.bin",
+        "file": "firmware_MTE8_V4_AF-A_V3.6.2.2_TV_MT-E8B-4GD_V4_20261008181648.bin",
+        "md5": "57b49306095ce718d52ebb1cf9e46f78",
+        "release_date": "20261008",
+        "sha256": "4ab15bdb8386c355cf6e7ae40807756d5451fc4a5794c7f930a8ddae13d76291",
+        "size": 10153064,
+        "source_url": "https://ossfiles002.oss-cn-shanghai.aliyuncs.com/_TV/MTE8B-4G3_AF_V4-A_BU_4G_TV/firmware_MTE8_V4_AF-A_V3.6.2.2_TV_MT-E8B-4GD_V4_20261008181648.bin",
+        "version": "3.6.2.2"
       }
     ]
   },
@@ -13164,6 +13216,253 @@
         "size": 10778132,
         "source_url": "https://ossfiles002.oss-cn-shanghai.aliyuncs.com/public/AY_H50_V0-AIOT_4G/firmware_AY_H50_V0-AIOT_V3.6.3.3_20261119165447.bin",
         "version": "3.6.3.3"
+      }
+    ]
+  },
+  "r1994": {
+    "APPName": "_WTD",
+    "DeviceCategory": "4",
+    "DeviceType": "A86G_V0-AIOT_4G_WTD",
+    "Solution": "AIOT",
+    "revisions": [
+      {
+        "archived_at": "2026-11-30T16:13:32Z",
+        "asset_url": "https://github.com/OpenIPC/anjoyupdates/releases/download/firmware-archive/r1994__firmware_A86G_V0-AIOT_V3.6.3.3_WTD_20261119163903.bin",
+        "file": "firmware_A86G_V0-AIOT_V3.6.3.3_WTD_20261119163903.bin",
+        "md5": "a6026b064438ba822315a79ace52f526",
+        "release_date": "20261119",
+        "sha256": "bfdb1a61436bd7444eaa9336ed35bfa421c722fc06d3c0748554e4c3d85345f0",
+        "size": 10778132,
+        "source_url": "https://ossfiles002.oss-cn-shanghai.aliyuncs.com/_WTD/A86G_V0-AIOT_4G_WTD/firmware_A86G_V0-AIOT_V3.6.3.3_WTD_20261119163903.bin",
+        "version": "3.6.3.3"
+      }
+    ]
+  },
+  "r1995": {
+    "APPName": "public",
+    "DeviceCategory": "4",
+    "DeviceType": "MYE22H_V0-AIOT_4G_TF",
+    "Solution": "AIOT",
+    "revisions": [
+      {
+        "archived_at": "2026-11-30T16:13:37Z",
+        "asset_url": "https://github.com/OpenIPC/anjoyupdates/releases/download/firmware-archive/r1995__firmware_MYE22H_V0_YT-AIOT_V3.6.1.3_TF_20260916152044.bin",
+        "file": "firmware_MYE22H_V0_YT-AIOT_V3.6.1.3_TF_20260916152044.bin",
+        "md5": "aa7140a187d3b02a0dac159460e24d24",
+        "release_date": "20260916",
+        "sha256": "bfeae678bda3e9490ee0e83c7f827146ff854a19e1394d056d0e57b68cca9b1f",
+        "size": 7444576,
+        "source_url": "https://ossfiles002.oss-cn-shanghai.aliyuncs.com/public/MYE22H_V0-AIOT_4G_TF/firmware_MYE22H_V0_YT-AIOT_V3.6.1.3_TF_20260916152044.bin",
+        "version": "3.6.1.3"
+      }
+    ]
+  },
+  "r1997": {
+    "APPName": "public",
+    "DeviceCategory": "i",
+    "DeviceType": "MCL12D2-18Y_AF_V0-A-H5",
+    "Solution": "AIOT",
+    "revisions": [
+      {
+        "archived_at": "2026-11-30T16:13:43Z",
+        "asset_url": "https://github.com/OpenIPC/anjoyupdates/releases/download/firmware-archive/r1997__firmware_MCL12D2_V0_AF-A-H5_V4.0.0.1_MCL12D2-18Y_V0_20261126110714.bin",
+        "file": "firmware_MCL12D2_V0_AF-A-H5_V4.0.0.1_MCL12D2-18Y_V0_20261126110714.bin",
+        "md5": "c3596a18d88b4d0ad83e13699201ad5f",
+        "release_date": "20261126",
+        "sha256": "0a785d026a782ac66fa438f321a67efc0c22f9661a9a39f4483b999e36b77a23",
+        "size": 11119480,
+        "source_url": "https://ossfiles002.oss-cn-shanghai.aliyuncs.com/public/MCL12D2-18Y_AF_V0-A-H5/firmware_MCL12D2_V0_AF-A-H5_V4.0.0.1_MCL12D2-18Y_V0_20261126110714.bin",
+        "version": "4.0.0.1"
+      }
+    ]
+  },
+  "r1998": {
+    "APPName": "public",
+    "DeviceCategory": "i",
+    "DeviceType": "MCL12EV3_V90-AIOT-H5",
+    "Solution": "AIOT",
+    "revisions": [
+      {
+        "archived_at": "2026-11-30T16:13:49Z",
+        "asset_url": "https://github.com/OpenIPC/anjoyupdates/releases/download/firmware-archive/r1998__firmware_MCL12EV3_V90-AIOT-H5_V4.0.0.1_T_MCL12EV3_V0_MCL12EV3_V90__20261126152043.bin",
+        "file": "firmware_MCL12EV3_V90-AIOT-H5_V4.0.0.1_T{MCL12EV3_V0_MCL12EV3_V90}_20261126152043.bin",
+        "md5": "8e470623caa752d33605edb215d50d5a",
+        "release_date": "20261126",
+        "sha256": "0d546fb7e75b79211571769ce77fc0805537fd8fd101dd7bba9e792478c22f69",
+        "size": 10492020,
+        "source_url": "https://ossfiles002.oss-cn-shanghai.aliyuncs.com/public/MCL12EV3_V90-AIOT-H5/firmware_MCL12EV3_V90-AIOT-H5_V4.0.0.1_T%7BMCL12EV3_V0_MCL12EV3_V90%7D_20261126152043.bin",
+        "version": "4.0.0.1"
+      }
+    ]
+  },
+  "r2002": {
+    "APPName": "_WTD",
+    "DeviceCategory": "4",
+    "DeviceType": "D76G_V3-AIOT_4G_WTD",
+    "Solution": "AIOT",
+    "revisions": [
+      {
+        "archived_at": "2026-11-30T16:13:55Z",
+        "asset_url": "https://github.com/OpenIPC/anjoyupdates/releases/download/firmware-archive/r2002__firmware_D76G_V3_YT-AIOT_V4.0.0.1_WTD_20261120142056.bin",
+        "file": "firmware_D76G_V3_YT-AIOT_V4.0.0.1_WTD_20261120142056.bin",
+        "md5": "6c5c4fb7231688d931dbc14eedafb36c",
+        "release_date": "20261120",
+        "sha256": "d110ba669296c17cb234244037b5b294b9977caa2631dfc93a494179576e14d0",
+        "size": 9602844,
+        "source_url": "https://ossfiles002.oss-cn-shanghai.aliyuncs.com/_WTD/D76G_V3-AIOT_4G_WTD/firmware_D76G_V3_YT-AIOT_V4.0.0.1_WTD_20261120142056.bin",
+        "version": "4.0.0.1"
+      }
+    ]
+  },
+  "r2003": {
+    "APPName": "_WTD",
+    "DeviceCategory": "4",
+    "DeviceType": "D76G_V3-AIOT_WTD",
+    "Solution": "AIOT",
+    "revisions": [
+      {
+        "archived_at": "2026-11-30T16:13:57Z",
+        "asset_url": "https://github.com/OpenIPC/anjoyupdates/releases/download/firmware-archive/r2002__firmware_D76G_V3_YT-AIOT_V4.0.0.1_WTD_20261120142056.bin",
+        "file": "firmware_D76G_V3_YT-AIOT_V4.0.0.1_WTD_20261120142056.bin",
+        "md5": "6c5c4fb7231688d931dbc14eedafb36c",
+        "release_date": "20261120",
+        "sha256": "d110ba669296c17cb234244037b5b294b9977caa2631dfc93a494179576e14d0",
+        "size": 9602844,
+        "source_url": "https://ossfiles002.oss-cn-shanghai.aliyuncs.com/_WTD/D76G_V3-AIOT_WTD/firmware_D76G_V3_YT-AIOT_V4.0.0.1_WTD_20261120142056.bin",
+        "version": "4.0.0.1"
+      }
+    ]
+  },
+  "r2004": {
+    "APPName": "_WTD",
+    "DeviceCategory": "4",
+    "DeviceType": "D76G_V1-AIOT_4G_WTD",
+    "Solution": "AIOT",
+    "revisions": [
+      {
+        "archived_at": "2026-11-30T16:14:03Z",
+        "asset_url": "https://github.com/OpenIPC/anjoyupdates/releases/download/firmware-archive/r2004__firmware_D76G_V1_YT-AIOT_V4.0.0.1_WTD_20261120142042.bin",
+        "file": "firmware_D76G_V1_YT-AIOT_V4.0.0.1_WTD_20261120142042.bin",
+        "md5": "cbd5208976c161f4b57f8670764aa51c",
+        "release_date": "20261120",
+        "sha256": "67e7ea14ae50119dda76d0794231c57bcb1680f808115975305953d0c9665162",
+        "size": 9602844,
+        "source_url": "https://ossfiles002.oss-cn-shanghai.aliyuncs.com/_WTD/D76G_V1-AIOT_4G_WTD/firmware_D76G_V1_YT-AIOT_V4.0.0.1_WTD_20261120142042.bin",
+        "version": "4.0.0.1"
+      }
+    ]
+  },
+  "r2005": {
+    "APPName": "_WTD",
+    "DeviceCategory": "4",
+    "DeviceType": "D76G_V1-AIOT_WTD",
+    "Solution": "AIOT",
+    "revisions": [
+      {
+        "archived_at": "2026-11-30T16:14:05Z",
+        "asset_url": "https://github.com/OpenIPC/anjoyupdates/releases/download/firmware-archive/r2004__firmware_D76G_V1_YT-AIOT_V4.0.0.1_WTD_20261120142042.bin",
+        "file": "firmware_D76G_V1_YT-AIOT_V4.0.0.1_WTD_20261120142042.bin",
+        "md5": "cbd5208976c161f4b57f8670764aa51c",
+        "release_date": "20261120",
+        "sha256": "67e7ea14ae50119dda76d0794231c57bcb1680f808115975305953d0c9665162",
+        "size": 9602844,
+        "source_url": "https://ossfiles002.oss-cn-shanghai.aliyuncs.com/_WTD/D76G_V1-AIOT_WTD/firmware_D76G_V1_YT-AIOT_V4.0.0.1_WTD_20261120142042.bin",
+        "version": "4.0.0.1"
+      }
+    ]
+  },
+  "r2006": {
+    "APPName": "_WTD",
+    "DeviceCategory": "4",
+    "DeviceType": "D72G_V2-AIOT_4G_WTD",
+    "Solution": "AIOT",
+    "revisions": [
+      {
+        "archived_at": "2026-11-30T16:14:10Z",
+        "asset_url": "https://github.com/OpenIPC/anjoyupdates/releases/download/firmware-archive/r2006__firmware_D72G_V2_YT-AIOT_V4.0.0.1_WTD_20261120142028.bin",
+        "file": "firmware_D72G_V2_YT-AIOT_V4.0.0.1_WTD_20261120142028.bin",
+        "md5": "9510eed5f49ce6082e226f8fdd2d4c18",
+        "release_date": "20261120",
+        "sha256": "cd80507fc614e5564427c554617625a106888a5b81dd1ece26defaafa0b3156f",
+        "size": 9602844,
+        "source_url": "https://ossfiles002.oss-cn-shanghai.aliyuncs.com/_WTD/D72G_V2-AIOT_4G_WTD/firmware_D72G_V2_YT-AIOT_V4.0.0.1_WTD_20261120142028.bin",
+        "version": "4.0.0.1"
+      }
+    ]
+  },
+  "r2007": {
+    "APPName": "_WTD",
+    "DeviceCategory": "4",
+    "DeviceType": "D72G_V2-AIOT_WTD",
+    "Solution": "AIOT",
+    "revisions": [
+      {
+        "archived_at": "2026-11-30T16:14:13Z",
+        "asset_url": "https://github.com/OpenIPC/anjoyupdates/releases/download/firmware-archive/r2006__firmware_D72G_V2_YT-AIOT_V4.0.0.1_WTD_20261120142028.bin",
+        "file": "firmware_D72G_V2_YT-AIOT_V4.0.0.1_WTD_20261120142028.bin",
+        "md5": "9510eed5f49ce6082e226f8fdd2d4c18",
+        "release_date": "20261120",
+        "sha256": "cd80507fc614e5564427c554617625a106888a5b81dd1ece26defaafa0b3156f",
+        "size": 9602844,
+        "source_url": "https://ossfiles002.oss-cn-shanghai.aliyuncs.com/_WTD/D72G_V2-AIOT_WTD/firmware_D72G_V2_YT-AIOT_V4.0.0.1_WTD_20261120142028.bin",
+        "version": "4.0.0.1"
+      }
+    ]
+  },
+  "r2008": {
+    "APPName": "_WTD",
+    "DeviceCategory": "4",
+    "DeviceType": "D72G_V0-AIOT_4G_WTD",
+    "Solution": "AIOT",
+    "revisions": [
+      {
+        "archived_at": "2026-11-30T16:14:17Z",
+        "asset_url": "https://github.com/OpenIPC/anjoyupdates/releases/download/firmware-archive/r2008__firmware_D72G_V0_YT-AIOT_V4.0.0.1_WTD_20261120142012.bin",
+        "file": "firmware_D72G_V0_YT-AIOT_V4.0.0.1_WTD_20261120142012.bin",
+        "md5": "ef2d2ba363925d78d944d5f4c78e3b61",
+        "release_date": "20261120",
+        "sha256": "979c7afe6880c34845773956438a472149b534134c8c552baf5b0ab352bf56ad",
+        "size": 9602844,
+        "source_url": "https://ossfiles002.oss-cn-shanghai.aliyuncs.com/_WTD/D72G_V0-AIOT_4G_WTD/firmware_D72G_V0_YT-AIOT_V4.0.0.1_WTD_20261120142012.bin",
+        "version": "4.0.0.1"
+      }
+    ]
+  },
+  "r2009": {
+    "APPName": "_WTD",
+    "DeviceCategory": "4",
+    "DeviceType": "D72G_V0-AIOT_WTD",
+    "Solution": "AIOT",
+    "revisions": [
+      {
+        "archived_at": "2026-11-30T16:14:20Z",
+        "asset_url": "https://github.com/OpenIPC/anjoyupdates/releases/download/firmware-archive/r2008__firmware_D72G_V0_YT-AIOT_V4.0.0.1_WTD_20261120142012.bin",
+        "file": "firmware_D72G_V0_YT-AIOT_V4.0.0.1_WTD_20261120142012.bin",
+        "md5": "ef2d2ba363925d78d944d5f4c78e3b61",
+        "release_date": "20261120",
+        "sha256": "979c7afe6880c34845773956438a472149b534134c8c552baf5b0ab352bf56ad",
+        "size": 9602844,
+        "source_url": "https://ossfiles002.oss-cn-shanghai.aliyuncs.com/_WTD/D72G_V0-AIOT_WTD/firmware_D72G_V0_YT-AIOT_V4.0.0.1_WTD_20261120142012.bin",
+        "version": "4.0.0.1"
+      }
+    ]
+  },
+  "r2016": {
+    "APPName": "_FN",
+    "DeviceCategory": "w",
+    "DeviceType": "CH-F18B-FN_V4-A_FN",
+    "Solution": "AIOT",
+    "revisions": [
+      {
+        "archived_at": "2026-11-30T16:14:25Z",
+        "asset_url": "https://github.com/OpenIPC/anjoyupdates/releases/download/firmware-archive/r2016__firmware_MYF18_V4_YT-A_V4.0.0.1_FN_CH-F18B-FN_V4_20261127153951.bin",
+        "file": "firmware_MYF18_V4_YT-A_V4.0.0.1_FN_CH-F18B-FN_V4_20261127153951.bin",
+        "md5": "466c1269ebb9faf8fbdb720cc6d0a9d2",
+        "release_date": "20261127",
+        "sha256": "db5419ed200af0d50588fd2ded7fcd0d4681d315a46dc15ac8a77ec8fb909384",
+        "size": 7741836,
+        "source_url": "https://ossfiles002.oss-cn-shanghai.aliyuncs.com/_FN/CH-F18B-FN_V4-A_FN/firmware_MYF18_V4_YT-A_V4.0.0.1_FN_CH-F18B-FN_V4_20261127153951.bin",
+        "version": "4.0.0.1"
       }
     ]
   },
